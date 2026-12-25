@@ -10,6 +10,12 @@ Situs booking untuk studio kuku. Pelanggan memilih perawatan, datang ke studio a
 
 > **Hanya pratinjau.** Ini proyek pribadi, jadi kode sumbernya tidak dibagikan.
 
+## Booking tiga langkah
+
+1. **Layanan:** gel polish, nail art, press-on custom, atau lepas gel, di studio atau di rumah
+2. **Jadwal dan data:** harga dan durasi tampil di ringkasan
+3. **Pembayaran:** DP di awal, sisanya setelah perawatan
+
 ## Fitur
 
 | Coba kuku virtual | Ukur kuku dari foto |
