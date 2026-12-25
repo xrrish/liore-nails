@@ -1,3 +1,5 @@
+**English** · [Bahasa Indonesia](README.id.md)
+
 # Lioré Nails
 
 ![The booking page, with treatments on the left and the appointment summary on the right](docs/cover.jpg)
