@@ -10,6 +10,12 @@ Booking website for a nail studio in Indonesia. Customers pick a treatment, choo
 
 > **Preview only.** This is a personal project, so the source code is private.
 
+## Booking in three steps
+
+1. **Treatment:** gel polish, nail art, custom press-on or removal, at the studio or at home
+2. **Schedule and details:** the price and duration update in the summary
+3. **Payment:** a deposit now, the rest after the treatment
+
 ## What it does
 
 | Virtual try-on | Nail size from a photo |
