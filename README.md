@@ -22,3 +22,5 @@ Booking website for a nail studio in Indonesia. Customers pick a treatment, choo
 <img src="docs/phone.jpg" width="260" alt="The booking page on a phone">
 
 The try-on's nail model was trained on the nails_segmentation dataset (Roboflow Universe, CC BY 4.0).
+
+**Built with** React and vinext, served through Cloudflare.
